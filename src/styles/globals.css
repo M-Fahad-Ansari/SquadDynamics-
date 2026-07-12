@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --primary: 221 83% 53%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 94%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 40% 94%;
+    --muted-foreground: 215 16% 47%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214 32% 88%;
+    --input: 214 32% 88%;
+    --ring: 221 83% 53%;
+
+    --role-dl: 262 83% 58%;
+    --role-lse: 199 89% 48%;
+    --role-tl: 160 84% 39%;
+    --role-po: 25 95% 53%;
+    --role-engineer: 217 91% 60%;
+    --role-admin: 0 72% 51%;
+
+    --tech-be: 158 64% 42%;
+    --tech-web: 199 89% 48%;
+    --tech-automation: 271 76% 60%;
+    --tech-ios: 220 9% 46%;
+    --tech-android: 122 39% 49%;
+
+    --brand-red: 356 74% 43%;
+    --brand-blue: 214 72% 33%;
+    --brand-green: 145 63% 35%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 222 47% 7%;
+    --foreground: 210 40% 96%;
+
+    --card: 222 44% 11%;
+    --card-foreground: 210 40% 96%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 222 47% 7%;
+
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 96%;
+
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --destructive: 0 63% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 33% 20%;
+    --input: 217 33% 20%;
+    --ring: 217 91% 60%;
+
+    --role-dl: 262 83% 68%;
+    --role-lse: 199 89% 58%;
+    --role-tl: 160 74% 49%;
+    --role-po: 25 95% 60%;
+    --role-engineer: 217 91% 66%;
+    --role-admin: 0 72% 61%;
+
+    --tech-be: 158 64% 52%;
+    --tech-web: 199 89% 58%;
+    --tech-automation: 271 76% 70%;
+    --tech-ios: 220 13% 65%;
+    --tech-android: 122 39% 59%;
+
+    --brand-red: 356 74% 55%;
+    --brand-blue: 214 72% 55%;
+    --brand-green: 145 55% 48%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-border;
+  }
+}
