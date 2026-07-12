@@ -1,12 +1,12 @@
 # Squad Dynamics
 
-An org-directory SPA for a banking engineering tribe — squads, leadership chains, engineer analytics and an admin console. Built as a Webpack 5 micro-frontend: `App.tsx` takes a `standalone` prop and runs either on its own (BrowserRouter) or embedded in a host shell (MemoryRouter).
+An org-directory SPA for a engineering tribe, squads, leadership chains, engineer analytics and an admin console. Built as a Webpack 5 micro-frontend: `App.tsx` takes a `standalone` prop and runs either on its own (BrowserRouter) or embedded in a host shell (MemoryRouter).
 
-All data is client-side. `fakeDb.ts` seeds a deterministic org — 1 tribe, 20 squads across 4 chapters, 4 DLs, 8 LSEs, 20 TLs, 20 POs and ~100 engineers — so there is no API to stand up.
+All data is client-side. `fakeDb.ts` seeds a deterministic org, 1 tribe, 20 squads across 4 chapters, 4 DLs, 8 LSEs, 20 TLs, 20 POs and ~100 engineers, so there is no API to stand up.
 
 ## Stack
 
-React 18 · TypeScript · Redux Toolkit · React Router 6 · Tailwind (dark mode) · Fuse.js · react-hook-form + Zod · Papaparse + SheetJS · Webpack 5 (Module Federation)
+React 18 · TypeScript · Redux Toolkit · React Router 6 · Tailwind (dark mode) · Webpack 5 (Module Federation)
 
 ## Running it
 
