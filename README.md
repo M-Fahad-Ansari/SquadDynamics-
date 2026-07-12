@@ -21,8 +21,7 @@ npm start        # http://localhost:3000
 
 Use the quick-login buttons on the login screen, or:
 
-| | |
-|---|---|
+
 | Admin | `admin@intelligenthub.com` / `admin123` |
 | Everyone else | `firstnamelastinitial@enbd.com` / `password123` |
 
